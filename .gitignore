@@ -1,0 +1,80 @@
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# --- Python basics ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+dist/
+build/
+
+# --- Secrets / tokens ---
+.env
+.env.*
+*.secret
+*.key
+
+# --- Caches / test artifacts ---
+.cache/
+.pytest_cache/
+
+# --- Project data & artifacts we don't publish ---
+# (use .gitkeep to keep empty dirs tracked)
+
+rendered_text/
+!rendered_text/.gitkeep
+
+evaluation/
+!summary_all.csv
+!summary_all.md
+!evaluation/.gitkeep
+
+operational_eval_artifacts/
+intrinsic_eval_artifacts/
+
+tools/tmp/
+*.tmp
+*.log
+
+# --- Training & truth data (large/private) ---
+training_data/
+truth_data.jsonl
+
+# Keep only the small demo gold set; ignore the rest
+testing_data/*
+!testing_data/10_sample_truth_with_input.jsonl
+
+# --- Model weights / checkpoints (if any) ---
+models/
+checkpoints/
+*.bin
+*.safetensors
+
+# --- Notebooks (optional) ---
+*.ipynb_checkpoints/
+
+# --- Other files ---
+prompt.txt
+suspicious_pairs.txt
+single_cli.py
+predict_single_model.py
+map_jsonl_to_pdf_consistent.py
+generated_inputs.jsonl
+dedup_check.py
+build_inputs_from_pdfs.py
+build_gold_text_from_pdf_gold.py
+tools/build_intrinsic_gold_from_rendered.py
+tools/
+extractor_gemma_new.py
