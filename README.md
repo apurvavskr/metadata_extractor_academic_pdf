@@ -1,4 +1,4 @@
-# Compact Language Models: Efficient Metadata Extraction on CPU for Academic Handbooks
+# Compact Language Models: Model Comparison
 
 ## Goal
 Extract a fixed schema from university module-handbook PDFs on a CPU-only device (MacBook M2 Pro 16 GB), comparing small model classes to pick a practical baseline for a prototype.
